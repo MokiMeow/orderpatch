@@ -1,0 +1,8 @@
+{"id":"counter","message":"bhai sabun 6, scrub 3, namak 4 bhej dena","expected":"apply"}
+{"id":"correction","message":"arre sorry, sabun total 2 dozen kar do","current":[{"sku":"S01","qty":6},{"sku":"S02","qty":3},{"sku":"G05","qty":4}],"expected":"apply"}
+{"id":"kannada","message":"ಸರ್ ಅಕ್ಕಿ ೩ ಕೆಜಿ, ಸಕ್ಕರೆ ೨ ಕೆಜಿ ಕಳಿಸಿ","expected":"apply"}
+{"id":"joined","message":"atta 2kg, tel 5ltr pls","expected":"apply"}
+{"id":"packs","message":"soda 2 peti, coffee 1 carton, chawal 1 bori bhejo","expected":"apply"}
+{"id":"absent","message":"bhai 3 coconut broom bhejna kal","expected":"clarify"}
+{"id":"size","message":"pivaro chai 2 carton chahiye","expected":"clarify"}
+{"id":"receipt","message":"bhai payment kar diya, receipt mila?","expected":"reject"}

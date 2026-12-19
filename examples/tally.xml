@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ENVELOPE>
+  <BODY>
+    <IMPORTDATA>
+      <REQUESTDATA>
+        <TALLYMESSAGE>
+          <STOCKITEM NAME="River Tea">
+            <GUID>tea-001</GUID>
+            <BASEUNITS>Nos</BASEUNITS>
+            <LANGUAGENAME.LIST>
+              <NAME.LIST TYPE="String"><NAME>River Tea</NAME><NAME>river</NAME></NAME.LIST>
+            </LANGUAGENAME.LIST>
+          </STOCKITEM>
+          <STOCKITEM NAME="Hill Rice"><GUID>rice-002</GUID><BASEUNITS>kg</BASEUNITS></STOCKITEM>
+        </TALLYMESSAGE>
+      </REQUESTDATA>
+    </IMPORTDATA>
+  </BODY>
+</ENVELOPE>

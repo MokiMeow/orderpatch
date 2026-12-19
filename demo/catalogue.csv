@@ -1,0 +1,21 @@
+sku,name,aliases,UQC,carton,box,bag,dozen
+S01,Mivlo Bath Soap,sabun|soap|ಸಾಬೂನು,PCS,48,24,,12
+S02,Mivlo Scrub Pad,scrub|scrubber,PCS,60,30,,12
+S03,Mivlo Dish Bar,bartan bar|dish bar,PCS,36,18,,12
+S04,Mivlo Floor Wash,pocha liquid|floor wash,PCS,12,6,,
+G01,Tavuno Rice,chawal|rice|ಅಕ್ಕಿ,KGS,,,25,
+G02,Tavuno Wheat Flour,atta|flour|ಗೋಧಿ ಹಿಟ್ಟು,KGS,,,10,
+G03,Tavuno Sunflower Oil,tel|oil|ಎಣ್ಣೆ,LTR,12,6,,
+G04,Tavuno Sugar,cheeni|sugar|ಸಕ್ಕರೆ,KGS,,,50,
+G05,Tavuno Salt Pouch,namak|salt,PCS,30,,,
+G06,Tavuno Pepper Jar,kali mirch|pepper,PCS,24,12,,12
+T01,Pivaro Tea 250g,pivaro chai|chai|tea,PCS,40,20,,
+T02,Pivaro Tea 500g,pivaro chai|chai|tea,PCS,20,10,,
+T03,Pivaro Coffee Jar,coffee|ಕಾಫಿ,PCS,24,12,,12
+B01,Zunelo Lime Soda,nimbu soda|soda,PCS,24,12,,12
+B02,Zunelo Mango Juice,aam juice|mango juice,PCS,30,15,,
+B03,Zunelo Guava Juice,amrud juice|guava juice,PCS,30,15,,
+B04,Zunelo Water,paani|water,PCS,24,12,,12
+P01,Kivoro Blue Pen,blue pen|neela pen,PCS,120,60,,12
+P02,Kivoro Pencil,pencil|ಪೆನ್ಸಿಲ್,PCS,144,72,,12
+P03,Kivoro Notebook,copy|notebook,PCS,48,24,,12

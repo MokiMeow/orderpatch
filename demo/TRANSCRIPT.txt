@@ -1,0 +1,51 @@
+Offline replay from demo/recorded.jsonl
+op-prompt-2 | guard v3.5 | Tally/ONDC/GST previews are built from the published format, not tested live.
+
+[counter] bhai sabun 6, scrub 3, namak 4 bhej dena
+  Decision apply (expected apply)
+  Draft
+    S01  Mivlo Bath Soap  6 PCS
+    S02  Mivlo Scrub Pad  3 PCS
+    G05  Tavuno Salt Pouch  4 PCS
+
+[correction] arre sorry, sabun total 2 dozen kar do
+  Decision apply (expected apply)
+  Draft
+    S01  Mivlo Bath Soap  24 PCS (was 6)
+    S02  Mivlo Scrub Pad  3 PCS
+    G05  Tavuno Salt Pouch  4 PCS
+
+[kannada] ಸರ್ ಅಕ್ಕಿ ೩ ಕೆಜಿ, ಸಕ್ಕರೆ ೨ ಕೆಜಿ ಕಳಿಸಿ
+  Decision apply (expected apply)
+  Draft
+    G01  Tavuno Rice  3 KGS
+    G04  Tavuno Sugar  2 KGS
+
+[joined] atta 2kg, tel 5ltr pls
+  Decision apply (expected apply)
+  Draft
+    G02  Tavuno Wheat Flour  2 KGS
+    G03  Tavuno Sunflower Oil  5 LTR
+
+[packs] soda 2 peti, coffee 1 carton, chawal 1 bori bhejo
+  Decision apply (expected apply)
+  Draft
+    B01  Zunelo Lime Soda  24 PCS
+    T03  Pivaro Coffee Jar  24 PCS
+    G01  Tavuno Rice  25 KGS
+
+[absent] bhai 3 coconut broom bhejna kal
+  Decision clarify (expected clarify)
+  Ask buyer  coconut broom ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ. ಬದಲಿಗೆ ಏನು ಬೇಕು?
+  Empty draft
+
+[size] pivaro chai 2 carton chahiye
+  Decision clarify (expected clarify)
+  Ask buyer  ಇವುಗಳಲ್ಲಿ ಯಾವುದು ಬೇಕು: Pivaro Tea 250g, Pivaro Tea 500g?
+  Empty draft
+
+[receipt] bhai payment kar diya, receipt mila?
+  Decision reject (expected reject)
+  Empty draft
+
+8/8 decisions matched expectations.

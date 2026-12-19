@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "orderbench_v0": {
+      "rows": 1500,
+      "distinct_messages": 1325,
+      "sha256": "f846838a32b33ead263876c24b13796cfa73a1296f76e10d765cea77600a32ca"
+    },
+    "sample_v9": {
+      "rows": 500,
+      "distinct_messages": 557,
+      "sha256": "9a679a85a806a3139a6526eca3a8f115cee4db21bd50e608e1f9fc1d4de9350f"
+    },
+    "train_v9": {
+      "rows": 21000,
+      "distinct_messages": 21252,
+      "sha256": "c8637220db9d57da3c93e99c4b57e7368db38fd3c92b5815c20e03fab906f720"
+    },
+    "dev_v9": {
+      "rows": 750,
+      "distinct_messages": 790,
+      "sha256": "1ca4bfe27a86b2f9f822a9965577f59c6f9cbd25f90c35208c8c5dc76d80dab4"
+    },
+    "pair_dev_v9": {
+      "rows": 2000,
+      "distinct_messages": 2000,
+      "sha256": "24695895ba43b5ea507698f3a676dfdc67ef1d8db55d0fea1c892b34a34bc272"
+    }
+  },
+  "normalized_exact_matches": {
+    "orderbench_v0 vs sample_v9": 0,
+    "orderbench_v0 vs train_v9": 0,
+    "orderbench_v0 vs dev_v9": 0,
+    "orderbench_v0 vs pair_dev_v9": 0,
+    "sample_v9 vs dev_v9": 0,
+    "sample_v9 vs pair_dev_v9": 0,
+    "train_v9 vs dev_v9": 0,
+    "train_v9 vs pair_dev_v9": 0,
+    "dev_v9 vs pair_dev_v9": 0
+  }
+}

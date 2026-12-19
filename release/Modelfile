@@ -1,0 +1,6 @@
+# Template only. Untested with live Ollama. Supply your own merged GGUF.
+# Keep the chat template embedded in the GGUF. Verify thinking is off.
+FROM ./orderpatch.gguf
+PARAMETER temperature 0
+PARAMETER num_ctx 8192
+PARAMETER num_predict 512

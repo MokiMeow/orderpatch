@@ -1,0 +1,6 @@
+[
+  {"id": "tea-500", "descriptor": {"name": "River Tea 500 g"},
+   "quantity": {"unitized": {"measure": {"unit": "gram", "value": "500"}}, "available": {"count": "20"}}},
+  {"id": "rice-1", "descriptor": {"name": "Hill Rice 1 kg"},
+   "quantity": {"unitized": {"measure": {"unit": "kilogram", "value": "1"}}}}
+]

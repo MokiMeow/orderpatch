@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "OB0172",
+    "input": {
+      "business": {
+        "id": "OB235336",
+        "industry": "grocery"
+      },
+      "unit_aliases": {
+        "peti": "CTN",
+        "roll": "ROL",
+        "bori": "BAG",
+        "box": "BOX",
+        "pack": "PAC",
+        "ton": "TON",
+        "pcs": "PCS",
+        "set": "SET",
+        "bottle": "BTL",
+        "metre": "MTR",
+        "kilo": "KGS",
+        "dozen": "DOZ"
+      },
+      "catalogue": [
+        {
+          "sku": "S92561",
+          "name": "Kalno UHT milk 1L (white label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 1L",
+            "white milk 1L",
+            "Kalno max",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 24
+          }
+        },
+        {
+          "sku": "S79135",
+          "name": "Falvi toor dal loose regular (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal regular",
+            "blue dal regular",
+            "Falvi mini",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 20
+          }
+        },
+        {
+          "sku": "S29766",
+          "name": "Kalno UHT milk 200ml (red label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 200ml",
+            "red milk 200ml",
+            "Kalno mini",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S17288",
+          "name": "Sovek mango pickle 400g (white label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 400g",
+            "white pickle 400g",
+            "Sovek max",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 18
+          }
+        },
+        {
+          "sku": "S48544",
+          "name": "Vaylu cumin pouch 50g (white label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 50g",
+            "white jeera 50g",
+            "Vaylu mini",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S40306",
+          "name": "Orvi leaf tea 250g (red label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 250g",
+            "red tea 250g",
+            "Orvi max",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36
+          }
+        },
+        {
+          "sku": "S75072",
+          "name": "Orvi leaf tea 100g (white label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 100g",
+            "white tea 100g",
+            "Orvi mini",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36,
+            "DOZ": 12
+          }
+        },
+        {
+          "sku": "S61994",
+          "name": "Tavro thick poha 500g (blue label)",
+          "aliases": [
+            "Tavro poha",
+            "Tavro poha 500g",
+            "blue poha 500g",
+            "Tavro mini",
+            "Tavro"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 8
+          }
+        },
+        {
+          "sku": "S29537",
+          "name": "Nivro groundnut oil 1L (green label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 1L",
+            "green oil 1L",
+            "Nivro max",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S91824",
+          "name": "Dumri elaichi rusk 180g (green label)",
+          "aliases": [
+            "Dumri rusk",
+            "Dumri rusk 180g",
+            "green rusk 180g",
+            "Dumri max",
+            "Dumri"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 10
+          }
+        },
+        {
+          "sku": "S20452",
+          "name": "Zunel lime bath bar 125g (green label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 125g",
+            "green soap 125g",
+            "Zunel max",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S20808",
+          "name": "Lumra steam rice loose bold (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice bold",
+            "red rice bold",
+            "Lumra max",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S57571",
+          "name": "Rimto wheat flour 5kg (black label)",
+          "aliases": [
+            "Rimto atta",
+            "Rimto atta 5kg",
+            "black atta 5kg",
+            "Rimto max",
+            "Rimto"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BAG": 5
+          }
+        },
+        {
+          "sku": "S35898",
+          "name": "Vaylu cumin pouch 200g (black label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 200g",
+            "black jeera 200g",
+            "Vaylu max",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S92726",
+          "name": "Falvi toor dal loose polished (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal polished",
+            "blue dal polished",
+            "Falvi max",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 25
+          }
+        },
+        {
+          "sku": "S30795",
+          "name": "Sovek mango pickle 200g (black label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 200g",
+            "black pickle 200g",
+            "Sovek mini",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 12
+          }
+        },
+        {
+          "sku": "S52348",
+          "name": "Vedru rock salt 250g (blue label)",
+          "aliases": [
+            "Vedru salt",
+            "Vedru salt 250g",
+            "blue salt 250g",
+            "Vedru mini",
+            "Vedru"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 25
+          }
+        },
+        {
+          "sku": "S18685",
+          "name": "Lumra steam rice loose fine (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice fine",
+            "red rice fine",
+            "Lumra mini",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S40619",
+          "name": "Zunel lime bath bar 75g (red label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 75g",
+            "red soap 75g",
+            "Zunel mini",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S79027",
+          "name": "Kovli thick poha 1kg (blue label)",
+          "aliases": [
+            "Kovli poha",
+            "Kovli poha 1kg",
+            "blue poha 1kg",
+            "Kovli max",
+            "Kovli"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 16
+          }
+        },
+        {
+          "sku": "S65130",
+          "name": "Nivro groundnut oil 500ml (black label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 500ml",
+            "black oil 500ml",
+            "Nivro mini",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        }
+      ],
+      "current": [],
+      "previous": [],
+      "pending": null,
+      "message": "Tavro poha aur bhejna 3 peti"
+    },
+    "gold": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S61994",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S61994": 24.0
+      }
+    },
+    "raw": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S61994",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S61994": 24.0
+      }
+    },
+    "guarded": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S61994",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S61994": 24.0
+      }
+    },
+    "correct": true
+  },
+  {
+    "id": "OB0177",
+    "input": {
+      "business": {
+        "id": "OB235336",
+        "industry": "grocery"
+      },
+      "unit_aliases": {
+        "peti": "CTN",
+        "roll": "ROL",
+        "bori": "BAG",
+        "box": "BOX",
+        "pack": "PAC",
+        "ton": "TON",
+        "pcs": "PCS",
+        "set": "SET",
+        "bottle": "BTL",
+        "metre": "MTR",
+        "kilo": "KGS",
+        "dozen": "DOZ"
+      },
+      "catalogue": [
+        {
+          "sku": "S13473",
+          "name": "Sovek mango pickle 400g (white label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 400g",
+            "white pickle 400g",
+            "Sovek max",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 18
+          }
+        },
+        {
+          "sku": "S86888",
+          "name": "Sovek mango pickle 200g (black label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 200g",
+            "black pickle 200g",
+            "Sovek mini",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 12
+          }
+        },
+        {
+          "sku": "S86215",
+          "name": "Dumri elaichi rusk 180g (green label)",
+          "aliases": [
+            "Dumri rusk",
+            "Dumri rusk 180g",
+            "green rusk 180g",
+            "Dumri max",
+            "Dumri"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 10
+          }
+        },
+        {
+          "sku": "S96768",
+          "name": "Nivro groundnut oil 500ml (black label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 500ml",
+            "black oil 500ml",
+            "Nivro mini",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S20903",
+          "name": "Zunel lime bath bar 125g (green label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 125g",
+            "green soap 125g",
+            "Zunel max",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S76022",
+          "name": "Vaylu cumin pouch 200g (black label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 200g",
+            "black jeera 200g",
+            "Vaylu max",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S80361",
+          "name": "Falvi toor dal loose regular (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal regular",
+            "blue dal regular",
+            "Falvi mini",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 20
+          }
+        },
+        {
+          "sku": "S50784",
+          "name": "Kovli thick poha 1kg (blue label)",
+          "aliases": [
+            "Kovli poha",
+            "Kovli poha 1kg",
+            "blue poha 1kg",
+            "Kovli max",
+            "Kovli"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 16
+          }
+        },
+        {
+          "sku": "S90140",
+          "name": "Orvi leaf tea 100g (white label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 100g",
+            "white tea 100g",
+            "Orvi mini",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36,
+            "DOZ": 12
+          }
+        },
+        {
+          "sku": "S88804",
+          "name": "Zunel lime bath bar 75g (red label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 75g",
+            "red soap 75g",
+            "Zunel mini",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S49085",
+          "name": "Orvi leaf tea 250g (red label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 250g",
+            "red tea 250g",
+            "Orvi max",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36
+          }
+        },
+        {
+          "sku": "S56304",
+          "name": "Rimto wheat flour 5kg (black label)",
+          "aliases": [
+            "Rimto atta",
+            "Rimto atta 5kg",
+            "black atta 5kg",
+            "Rimto max",
+            "Rimto"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BAG": 5
+          }
+        },
+        {
+          "sku": "S22514",
+          "name": "Lumra steam rice loose bold (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice bold",
+            "red rice bold",
+            "Lumra max",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S99787",
+          "name": "Falvi toor dal loose polished (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal polished",
+            "blue dal polished",
+            "Falvi max",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 25
+          }
+        },
+        {
+          "sku": "S75977",
+          "name": "Nivro groundnut oil 1L (green label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 1L",
+            "green oil 1L",
+            "Nivro max",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S78380",
+          "name": "Lumra steam rice loose fine (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice fine",
+            "red rice fine",
+            "Lumra mini",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S41496",
+          "name": "Vedru rock salt 250g (blue label)",
+          "aliases": [
+            "Vedru salt",
+            "Vedru salt 250g",
+            "blue salt 250g",
+            "Vedru mini",
+            "Vedru"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 25
+          }
+        },
+        {
+          "sku": "S54874",
+          "name": "Kalno UHT milk 1L (white label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 1L",
+            "white milk 1L",
+            "Kalno max",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 24
+          }
+        },
+        {
+          "sku": "S99271",
+          "name": "Tavro thick poha 500g (blue label)",
+          "aliases": [
+            "Tavro poha",
+            "Tavro poha 500g",
+            "blue poha 500g",
+            "Tavro mini",
+            "Tavro"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1
+          }
+        },
+        {
+          "sku": "S29392",
+          "name": "Kalno UHT milk 200ml (red label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 200ml",
+            "red milk 200ml",
+            "Kalno mini",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S73806",
+          "name": "Vaylu cumin pouch 50g (white label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 50g",
+            "white jeera 50g",
+            "Vaylu mini",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        }
+      ],
+      "current": [],
+      "previous": [],
+      "pending": null,
+      "message": "Tavro poha aur bhejna 3 peti"
+    },
+    "gold": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "missing_unit_conversion",
+          "candidates": [
+            "S99271"
+          ],
+          "question": "Doosri unit mein kitna hoga?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "raw": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "missing_unit_conversion",
+          "candidates": [
+            "S99271"
+          ],
+          "question": "Tavro thick poha 500g (blue label) ki quantity PAC mein bataoge?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "guarded": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "missing_unit_conversion",
+          "candidates": [
+            "S99271"
+          ],
+          "question": "Tavro thick poha 500g (blue label) ki quantity PAC mein bataoge?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "correct": true
+  },
+  {
+    "id": "OB0337",
+    "input": {
+      "business": {
+        "id": "OB235336",
+        "industry": "grocery"
+      },
+      "unit_aliases": {
+        "peti": "CTN",
+        "roll": "ROL",
+        "bori": "BAG",
+        "box": "BOX",
+        "pack": "PAC",
+        "ton": "TON",
+        "pcs": "PCS",
+        "set": "SET",
+        "bottle": "BTL",
+        "metre": "MTR",
+        "kilo": "KGS",
+        "dozen": "DOZ"
+      },
+      "catalogue": [
+        {
+          "sku": "S74048",
+          "name": "Nivro groundnut oil 500ml (black label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 500ml",
+            "black oil 500ml",
+            "Nivro mini",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S19027",
+          "name": "Tavro thick poha 1kg (blue label)",
+          "aliases": [
+            "Tavro poha",
+            "Tavro poha 1kg",
+            "blue poha 1kg",
+            "Tavro max",
+            "Tavro"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 16
+          }
+        },
+        {
+          "sku": "S75880",
+          "name": "Sovek mango pickle 200g (black label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 200g",
+            "black pickle 200g",
+            "Sovek mini",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 12
+          }
+        },
+        {
+          "sku": "S98639",
+          "name": "Nivro groundnut oil 1L (green label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 1L",
+            "green oil 1L",
+            "Nivro max",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S39791",
+          "name": "Vaylu cumin pouch 200g (black label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 200g",
+            "black jeera 200g",
+            "Vaylu max",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S96373",
+          "name": "Dumri elaichi rusk 180g (green label)",
+          "aliases": [
+            "Dumri rusk",
+            "Dumri rusk 180g",
+            "green rusk 180g",
+            "Dumri max",
+            "Dumri"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 10
+          }
+        },
+        {
+          "sku": "S43715",
+          "name": "Kalno UHT milk 200ml (red label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 200ml",
+            "red milk 200ml",
+            "Kalno mini",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S72766",
+          "name": "Lumra steam rice loose fine (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice fine",
+            "red rice fine",
+            "Lumra mini",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S41914",
+          "name": "Falvi toor dal loose regular (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal regular",
+            "blue dal regular",
+            "Falvi mini",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 20
+          }
+        },
+        {
+          "sku": "S57231",
+          "name": "Rimto wheat flour 5kg (black label)",
+          "aliases": [
+            "Rimto atta",
+            "Rimto atta 5kg",
+            "black atta 5kg",
+            "Rimto max",
+            "Rimto"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BAG": 5
+          }
+        },
+        {
+          "sku": "S39142",
+          "name": "Vaylu cumin pouch 50g (white label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 50g",
+            "white jeera 50g",
+            "Vaylu mini",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S16970",
+          "name": "Tavro thick poha 500g (blue label)",
+          "aliases": [
+            "Tavro poha",
+            "Tavro poha 500g",
+            "blue poha 500g",
+            "Tavro mini",
+            "Tavro"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 8
+          }
+        },
+        {
+          "sku": "S69397",
+          "name": "Orvi leaf tea 100g (white label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 100g",
+            "white tea 100g",
+            "Orvi mini",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36,
+            "DOZ": 12
+          }
+        },
+        {
+          "sku": "S72876",
+          "name": "Vedru rock salt 250g (blue label)",
+          "aliases": [
+            "Vedru salt",
+            "Vedru salt 250g",
+            "blue salt 250g",
+            "Vedru mini",
+            "Vedru"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 25
+          }
+        },
+        {
+          "sku": "S46026",
+          "name": "Kalno UHT milk 1L (white label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 1L",
+            "white milk 1L",
+            "Kalno max",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 24
+          }
+        },
+        {
+          "sku": "S38269",
+          "name": "Zunel lime bath bar 75g (red label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 75g",
+            "red soap 75g",
+            "Zunel mini",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S12609",
+          "name": "Falvi toor dal loose polished (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal polished",
+            "blue dal polished",
+            "Falvi max",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 25
+          }
+        },
+        {
+          "sku": "S23595",
+          "name": "Sovek mango pickle 400g (white label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 400g",
+            "white pickle 400g",
+            "Sovek max",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 18
+          }
+        },
+        {
+          "sku": "S67582",
+          "name": "Orvi leaf tea 250g (red label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 250g",
+            "red tea 250g",
+            "Orvi max",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36
+          }
+        },
+        {
+          "sku": "S89310",
+          "name": "Lumra steam rice loose bold (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice bold",
+            "red rice bold",
+            "Lumra max",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S67116",
+          "name": "Zunel lime bath bar 125g (green label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 125g",
+            "green soap 125g",
+            "Zunel max",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        }
+      ],
+      "current": [],
+      "previous": [],
+      "pending": null,
+      "message": "Tavro poha aur bhejna 3 peti"
+    },
+    "gold": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "ambiguous_product",
+          "candidates": [
+            "S16970",
+            "S19027"
+          ],
+          "question": "Kaun sa wala?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "raw": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "ambiguous_product",
+          "candidates": [
+            "S16970",
+            "S19027"
+          ],
+          "question": "Inmein se kaunsa chahiye: Tavro thick poha 1kg (blue label), Tavro thick poha 500g (blue label)?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "guarded": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "ambiguous_product",
+          "candidates": [
+            "S16970",
+            "S19027"
+          ],
+          "question": "Inmein se kaunsa chahiye: Tavro thick poha 1kg (blue label), Tavro thick poha 500g (blue label)?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "correct": true
+  },
+  {
+    "id": "OB0535",
+    "input": {
+      "business": {
+        "id": "OB235336",
+        "industry": "grocery"
+      },
+      "unit_aliases": {
+        "peti": "CTN",
+        "roll": "ROL",
+        "bori": "BAG",
+        "box": "BOX",
+        "pack": "PAC",
+        "ton": "TON",
+        "pcs": "PCS",
+        "set": "SET",
+        "bottle": "BTL",
+        "metre": "MTR",
+        "kilo": "KGS",
+        "dozen": "DOZ"
+      },
+      "catalogue": [
+        {
+          "sku": "S46680",
+          "name": "Falvi toor dal loose polished (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal polished",
+            "blue dal polished",
+            "Falvi max",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 25
+          }
+        },
+        {
+          "sku": "S67722",
+          "name": "Kovli thick poha 1kg (blue label)",
+          "aliases": [
+            "Kovli poha",
+            "Kovli poha 1kg",
+            "blue poha 1kg",
+            "Kovli max",
+            "Kovli"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 16
+          }
+        },
+        {
+          "sku": "S90446",
+          "name": "Vedru rock salt 250g (blue label)",
+          "aliases": [
+            "Vedru salt",
+            "Vedru salt 250g",
+            "blue salt 250g",
+            "Vedru mini",
+            "Vedru"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 25
+          }
+        },
+        {
+          "sku": "S62229",
+          "name": "Zunel lime bath bar 125g (green label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 125g",
+            "green soap 125g",
+            "Zunel max",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S70595",
+          "name": "Vaylu cumin pouch 50g (white label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 50g",
+            "white jeera 50g",
+            "Vaylu mini",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S39622",
+          "name": "Falvi toor dal loose regular (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal regular",
+            "blue dal regular",
+            "Falvi mini",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 20
+          }
+        },
+        {
+          "sku": "S94837",
+          "name": "Kalno UHT milk 1L (white label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 1L",
+            "white milk 1L",
+            "Kalno max",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 24
+          }
+        },
+        {
+          "sku": "S40357",
+          "name": "Dumri elaichi rusk 180g (green label)",
+          "aliases": [
+            "Dumri rusk",
+            "Dumri rusk 180g",
+            "green rusk 180g",
+            "Dumri max",
+            "Dumri"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 10
+          }
+        },
+        {
+          "sku": "S37593",
+          "name": "Lumra steam rice loose fine (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice fine",
+            "red rice fine",
+            "Lumra mini",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S23067",
+          "name": "Kalno UHT milk 200ml (red label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 200ml",
+            "red milk 200ml",
+            "Kalno mini",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S39357",
+          "name": "Orvi leaf tea 250g (red label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 250g",
+            "red tea 250g",
+            "Orvi max",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36
+          }
+        },
+        {
+          "sku": "S93100",
+          "name": "Zunel lime bath bar 75g (red label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 75g",
+            "red soap 75g",
+            "Zunel mini",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S88412",
+          "name": "Rimto wheat flour 5kg (black label)",
+          "aliases": [
+            "Rimto atta",
+            "Rimto atta 5kg",
+            "black atta 5kg",
+            "Rimto max",
+            "Rimto"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BAG": 5
+          }
+        },
+        {
+          "sku": "S57466",
+          "name": "Sovek mango pickle 400g (white label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 400g",
+            "white pickle 400g",
+            "Sovek max",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 18
+          }
+        },
+        {
+          "sku": "S33166",
+          "name": "Orvi leaf tea 100g (white label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 100g",
+            "white tea 100g",
+            "Orvi mini",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36,
+            "DOZ": 12
+          }
+        },
+        {
+          "sku": "S14457",
+          "name": "Vaylu cumin pouch 200g (black label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 200g",
+            "black jeera 200g",
+            "Vaylu max",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S82797",
+          "name": "Sovek mango pickle 200g (black label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 200g",
+            "black pickle 200g",
+            "Sovek mini",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 12
+          }
+        },
+        {
+          "sku": "S56500",
+          "name": "Rivni thick poha 500g (blue label)",
+          "aliases": [
+            "Rivni poha",
+            "Rivni poha 500g",
+            "blue poha 500g",
+            "Rivni mini",
+            "Rivni"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 8
+          }
+        },
+        {
+          "sku": "S55950",
+          "name": "Nivro groundnut oil 1L (green label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 1L",
+            "green oil 1L",
+            "Nivro max",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S99550",
+          "name": "Nivro groundnut oil 500ml (black label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 500ml",
+            "black oil 500ml",
+            "Nivro mini",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S86146",
+          "name": "Lumra steam rice loose bold (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice bold",
+            "red rice bold",
+            "Lumra max",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        }
+      ],
+      "current": [],
+      "previous": [],
+      "pending": null,
+      "message": "Tavro poha aur bhejna 3 peti"
+    },
+    "gold": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "not_in_catalogue",
+          "candidates": [],
+          "question": "Ye maal nahi hai, naam phir batana?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "raw": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "ambiguous_product",
+          "candidates": [
+            "S56500",
+            "S67722"
+          ],
+          "question": "Inmein se kaunsa chahiye: Kovli thick poha 1kg (blue label), Rivni thick poha 500g (blue label)?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "guarded": {
+      "answer": {
+        "decision": "clarify",
+        "operations": [],
+        "clarify": {
+          "reason": "ambiguous_product",
+          "candidates": [
+            "S56500",
+            "S67722"
+          ],
+          "question": "Inmein se kaunsa chahiye: Kovli thick poha 1kg (blue label), Rivni thick poha 500g (blue label)?"
+        },
+        "reject": null
+      },
+      "draft": {}
+    },
+    "correct": false
+  },
+  {
+    "id": "OB0629",
+    "input": {
+      "business": {
+        "id": "OB235336",
+        "industry": "grocery"
+      },
+      "unit_aliases": {
+        "peti": "CTN",
+        "roll": "ROL",
+        "bori": "BAG",
+        "box": "BOX",
+        "pack": "PAC",
+        "ton": "TON",
+        "pcs": "PCS",
+        "set": "SET",
+        "bottle": "BTL",
+        "metre": "MTR",
+        "kilo": "KGS",
+        "dozen": "DOZ"
+      },
+      "catalogue": [
+        {
+          "sku": "S22445",
+          "name": "Rivni thick poha 500g (blue label)",
+          "aliases": [
+            "Rivni poha",
+            "Rivni poha 500g",
+            "blue poha 500g",
+            "Rivni mini",
+            "Rivni"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 8
+          }
+        },
+        {
+          "sku": "S81622",
+          "name": "Zunel lime bath bar 75g (red label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 75g",
+            "red soap 75g",
+            "Zunel mini",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        },
+        {
+          "sku": "S26259",
+          "name": "Falvi toor dal loose polished (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal polished",
+            "blue dal polished",
+            "Falvi max",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 25
+          }
+        },
+        {
+          "sku": "S88223",
+          "name": "Rimto wheat flour 5kg (black label)",
+          "aliases": [
+            "Rimto atta",
+            "Rimto atta 5kg",
+            "black atta 5kg",
+            "Rimto max",
+            "Rimto"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BAG": 5
+          }
+        },
+        {
+          "sku": "S23055",
+          "name": "Sovek mango pickle 200g (black label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 200g",
+            "black pickle 200g",
+            "Sovek mini",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 12
+          }
+        },
+        {
+          "sku": "S43972",
+          "name": "Orvi leaf tea 250g (red label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 250g",
+            "red tea 250g",
+            "Orvi max",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36
+          }
+        },
+        {
+          "sku": "S49658",
+          "name": "Vaylu cumin pouch 50g (white label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 50g",
+            "white jeera 50g",
+            "Vaylu mini",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S47724",
+          "name": "Vedru rock salt 250g (blue label)",
+          "aliases": [
+            "Vedru salt",
+            "Vedru salt 250g",
+            "blue salt 250g",
+            "Vedru mini",
+            "Vedru"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 25
+          }
+        },
+        {
+          "sku": "S81648",
+          "name": "Dumri elaichi rusk 180g (green label)",
+          "aliases": [
+            "Dumri rusk",
+            "Dumri rusk 180g",
+            "green rusk 180g",
+            "Dumri max",
+            "Dumri"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 10
+          }
+        },
+        {
+          "sku": "S67204",
+          "name": "Orvi leaf tea 100g (white label)",
+          "aliases": [
+            "Orvi tea",
+            "Orvi tea 100g",
+            "white tea 100g",
+            "Orvi mini",
+            "Orvi"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "CTN": 36,
+            "DOZ": 12
+          }
+        },
+        {
+          "sku": "S42222",
+          "name": "Vaylu cumin pouch 200g (black label)",
+          "aliases": [
+            "Vaylu jeera",
+            "Vaylu jeera 200g",
+            "black jeera 200g",
+            "Vaylu max",
+            "Vaylu"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "BOX": 15
+          }
+        },
+        {
+          "sku": "S11364",
+          "name": "Tavro thick poha 1kg (blue label)",
+          "aliases": [
+            "Tavro poha",
+            "Tavro poha 1kg",
+            "blue poha 1kg",
+            "Tavro max",
+            "Tavro"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 16
+          }
+        },
+        {
+          "sku": "S26507",
+          "name": "Kalno UHT milk 1L (white label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 1L",
+            "white milk 1L",
+            "Kalno max",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 24
+          }
+        },
+        {
+          "sku": "S77793",
+          "name": "Nivro groundnut oil 1L (green label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 1L",
+            "green oil 1L",
+            "Nivro max",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S72683",
+          "name": "Kalno UHT milk 200ml (red label)",
+          "aliases": [
+            "Kalno milk",
+            "Kalno milk 200ml",
+            "red milk 200ml",
+            "Kalno mini",
+            "Kalno"
+          ],
+          "base_unit": "PAC",
+          "units": {
+            "PAC": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S97431",
+          "name": "Nivro groundnut oil 500ml (black label)",
+          "aliases": [
+            "Nivro oil",
+            "Nivro oil 500ml",
+            "black oil 500ml",
+            "Nivro mini",
+            "Nivro"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 6
+          }
+        },
+        {
+          "sku": "S77047",
+          "name": "Falvi toor dal loose regular (blue label)",
+          "aliases": [
+            "Falvi dal",
+            "Falvi dal regular",
+            "blue dal regular",
+            "Falvi mini",
+            "Falvi"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 20
+          }
+        },
+        {
+          "sku": "S83066",
+          "name": "Lumra steam rice loose bold (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice bold",
+            "red rice bold",
+            "Lumra max",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S26754",
+          "name": "Sovek mango pickle 400g (white label)",
+          "aliases": [
+            "Sovek pickle",
+            "Sovek pickle 400g",
+            "white pickle 400g",
+            "Sovek max",
+            "Sovek"
+          ],
+          "base_unit": "BTL",
+          "units": {
+            "BTL": 1,
+            "CTN": 18
+          }
+        },
+        {
+          "sku": "S46068",
+          "name": "Lumra steam rice loose fine (red label)",
+          "aliases": [
+            "Lumra rice",
+            "Lumra rice fine",
+            "red rice fine",
+            "Lumra mini",
+            "Lumra"
+          ],
+          "base_unit": "KGS",
+          "units": {
+            "KGS": 1,
+            "BAG": 30
+          }
+        },
+        {
+          "sku": "S68575",
+          "name": "Zunel lime bath bar 125g (green label)",
+          "aliases": [
+            "Zunel soap",
+            "Zunel soap 125g",
+            "green soap 125g",
+            "Zunel max",
+            "Zunel"
+          ],
+          "base_unit": "PCS",
+          "units": {
+            "PCS": 1,
+            "BOX": 48
+          }
+        }
+      ],
+      "current": [],
+      "previous": [],
+      "pending": null,
+      "message": "Tavro poha aur bhejna 3 peti"
+    },
+    "gold": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S11364",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S11364": 48.0
+      }
+    },
+    "raw": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S11364",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S11364": 48.0
+      }
+    },
+    "guarded": {
+      "answer": {
+        "decision": "apply",
+        "operations": [
+          {
+            "op": "add",
+            "sku": "S11364",
+            "qty": 3,
+            "unit": "CTN"
+          }
+        ],
+        "clarify": null,
+        "reject": null
+      },
+      "draft": {
+        "S11364": 48.0
+      }
+    },
+    "correct": true
+  }
+]

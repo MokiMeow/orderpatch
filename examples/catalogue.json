@@ -1,0 +1,5 @@
+[
+  {"sku": "001", "name": "River Tea", "aliases": ["river", "चाय"], "base_unit": "PCS",
+   "units": {"PCS": 1, "CTN": 24, "BOX": 6}},
+  {"sku": "002", "name": "Hill Rice", "aliases": ["hill", "ಅಕ್ಕಿ"], "base_unit": "KGS"}
+]

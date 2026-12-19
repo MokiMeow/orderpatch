@@ -1,0 +1,6 @@
+{
+  "STOCKITEM": [
+    {"GUID": "tea-001", "NAME": "River Tea", "BASEUNITS": "Nos", "ALIAS": "river"},
+    {"GUID": "rice-002", "NAME": "Hill Rice", "BASEUNITS": "kg"}
+  ]
+}

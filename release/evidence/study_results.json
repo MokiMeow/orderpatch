@@ -1,0 +1,1322 @@
+{
+  "study": "SIMULATED line review, no human timing",
+  "seed": 330191,
+  "drafts": 100,
+  "inputs_sha256": "82d98b96b01d240bcbcbf13263c8b47d6485b31d8054300b0c6c5eb3ae722840",
+  "replies_sha256": "4d78b903fc72c8c6dd69cc0ee28d4305ce51c205ed07086e92956411d4c0036f",
+  "manual_lines": 556,
+  "manual_errors_assumed": 0,
+  "assisted_lines": 293,
+  "applies": 85,
+  "changed_lines": 207,
+  "flagged_lines": 86,
+  "wrong_applies": 16,
+  "errors_on_accepted_lines": 46,
+  "errors_outside_changed_lines": 0,
+  "invalid": 2,
+  "clarifications": 13,
+  "unresolved": 15,
+  "line_errors_including_unchanged_holds": 76,
+  "details": [
+    {
+      "id": "SIM001",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM002",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM003",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM004",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM005",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM006",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM007",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ]
+    },
+    {
+      "id": "SIM008",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM009",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM010",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM011",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P5",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM012",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM013",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM014",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM015",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 4,
+      "checked": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM016",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P5",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM017",
+      "decision": "clarify",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P1",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM018",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM019",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM020",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P2"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM021",
+      "decision": "clarify",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "SIM022",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM023",
+      "decision": "clarify",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P2",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM024",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM025",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM026",
+      "decision": "clarify",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "SIM027",
+      "decision": "clarify",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P3",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM028",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P2"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM029",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 3,
+      "checked": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P6"
+      ]
+    },
+    {
+      "id": "SIM030",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM031",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P2"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM032",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM033",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P5",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM034",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM035",
+      "decision": "clarify",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "id": "SIM036",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM037",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM038",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 3,
+      "checked": [
+        "P3",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P7"
+      ]
+    },
+    {
+      "id": "SIM039",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM040",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM041",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM042",
+      "decision": "clarify",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P2",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM043",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM044",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM045",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM046",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM047",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM048",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM049",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM050",
+      "decision": "clarify",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "SIM051",
+      "decision": "clarify",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P2",
+        "P6"
+      ]
+    },
+    {
+      "id": "SIM052",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P2"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM053",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM054",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM055",
+      "decision": "invalid",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "SIM056",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM057",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM058",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM059",
+      "decision": "clarify",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "SIM060",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM061",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM062",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P5",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM063",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM064",
+      "decision": "clarify",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM065",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM066",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM067",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM068",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM069",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P2"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM070",
+      "decision": "clarify",
+      "manual": 6,
+      "assisted": 6,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "errors": [
+        "P1",
+        "P6"
+      ]
+    },
+    {
+      "id": "SIM071",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM072",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM073",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM074",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM075",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM076",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM077",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM078",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM079",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM080",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P4",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM081",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM082",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM083",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM084",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM085",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM086",
+      "decision": "invalid",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P1",
+        "P4"
+      ]
+    },
+    {
+      "id": "SIM087",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P3",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM088",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM089",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM090",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 7,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "errors": [
+        "P2",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "id": "SIM091",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P5"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM092",
+      "decision": "clarify",
+      "manual": 4,
+      "assisted": 4,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "errors": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "SIM093",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 5,
+      "checked": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "errors": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "SIM094",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM095",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P6",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM096",
+      "decision": "apply",
+      "manual": 4,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P3"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM097",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P6",
+        "P7"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM098",
+      "decision": "apply",
+      "manual": 6,
+      "assisted": 2,
+      "checked": [
+        "P5",
+        "P6"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM099",
+      "decision": "apply",
+      "manual": 7,
+      "assisted": 2,
+      "checked": [
+        "P1",
+        "P4"
+      ],
+      "errors": []
+    },
+    {
+      "id": "SIM100",
+      "decision": "apply",
+      "manual": 5,
+      "assisted": 2,
+      "checked": [
+        "P2",
+        "P3"
+      ],
+      "errors": []
+    }
+  ]
+}

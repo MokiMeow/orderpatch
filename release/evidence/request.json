@@ -1,0 +1,12 @@
+{
+  "business": {"id": "counter", "industry": "grocery"},
+  "catalogue": [
+    {"sku": "S01", "name": "Mivlo Bath Soap", "aliases": ["sabun"], "base_unit": "PCS", "units": {"PCS": 1, "DOZ": 12}},
+    {"sku": "S02", "name": "Mivlo Scrub Pad", "aliases": ["scrub"], "base_unit": "PCS", "units": {"PCS": 1}}
+  ],
+  "unit_aliases": {"dozen": "DOZ", "pieces": "PCS"},
+  "current": [{"sku": "S01", "qty": 6}, {"sku": "S02", "qty": 3}],
+  "previous": [],
+  "pending": null,
+  "message": "arre sorry, sabun total 2 dozen kar do"
+}

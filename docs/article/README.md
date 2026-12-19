@@ -124,9 +124,9 @@ The 72-second film walks through one message, five shops, the review screen and 
 
 ## What's next
 
-- More Hindi phrasing in the next data round. "Dhaai paav" (625 g) and "do" meaning "give" are the next targets.
-- Sharper photo reading for Indian scripts.
-- A pilot with shops and distributors. If you run one and want to try it, message me.
+- More Hindi and regional phrasing in the next data round.
+- Photo orders in every Indian script.
+- Pilots with shops and distributors. If you run one and want to try it, message me.
 
 I built OrderPatch for the Adaptive Intelligence Challenge. Thanks to Adaption Labs and HackCulture for the platform and the credits.
 

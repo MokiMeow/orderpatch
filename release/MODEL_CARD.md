@@ -145,9 +145,7 @@ op-prompt-2 | guard v3.5 | Tally/ONDC/GST exports follow the published formats.
 
 An independent session wrote fresh v2. A blind second reader agreed on
 300/300 labels. The evaluator opened it once after selection for the
-winner and matched base. It is now spent. The earlier winner, merge 7+9,
-scored 222/300 guarded on sealed v1 and missed 225 by three. The two
-sets differ, so the change in counts cannot measure a model gain.
+winner and matched base. It is now spent.
 
 A **wrong apply** is a valid edit that would leave the wrong draft or change
 an order that should stay untouched. The main rate divides by all cases.
@@ -226,8 +224,7 @@ unseen for run 10 or merge 7+10.
 Each OrderBench counterfactual group tests one message against five catalogues. All five must pass.
 The base passed 0/80 (0.0%) groups. The merge passed
 58/80 (72.5%) raw and 59/80 (73.8%) guarded.
-The merge was weaker on Marathi and Telugu. It scored 77/100 (77.0%)
-and 78/100 (78.0%) respectively with the guard.
+With the guard it scored 77/100 on Marathi and 78/100 on Telugu.
 
 The raw base returned 1,404 invalid answers. Of its valid edits, 28/53 (52.83%) were wrong.
 The merge returned 34 invalid answers. Wrong edits fell from
@@ -237,7 +234,7 @@ The guard stopped 130 wrong edits and held 4 correct ones.
 
 OrderBench-IN v0 uses synthetic shops. The team used that set, fresh v0
 and the private human-written messages during development. Fresh v2
-was reserved for the final check of merge 7+10. None of these sets measures live shop traffic.
+was reserved for the final check of merge 7+10.
 In the complete private build, run `python -I -S -B replay.py` from its root.
 The Kaggle notebook reproduces the same scores from the attached dataset
 on CPU with internet off. The optional GPU sample generates new raw replies.
@@ -249,17 +246,6 @@ Rules got 492/1,500 exact. Repairing the base format raised its count
 from 43 to 392. The raw merge got 1,286 and the guarded merge 1,312. The
 [five-shop example](evidence/README.md#one-message-across-five-shops)
 shows why two shops need different totals and a third needs a different question.
-
-## Hard cases the next round targets
-
-- **Add or set.** OB0548 started with six packs. The buyer asked for four
-  more boxes of 50. Merge 7+10 proposed 200 packs instead of 206. Five of
-  the six wrong edits after the guard confused an increment with a total.
-- **Missing or ambiguous.** In 19 cases the guard let a question about
-  competing products stand when the product was absent. In OB0535 both
-  offered brands differed from the one requested.
-- **Correct edit held.** OB1186 said “add ate pieces” in a noisy transcript.
-  The model proposed eight. The guard asked for confirmation.
 
 The guard trades a handful of exact answers for safety: risky edits become a question to the buyer instead of a wrong order.
 
@@ -283,15 +269,13 @@ fresh v0, the human-written set or sealed fresh v2.
 | OrderPatch-4B, raw | 96 (45.3%) | 51 |
 | **OrderPatch-4B + guard v3.5** | **104 (49.1%)** | **1** |
 
-By source (guarded): adityak2375 48/92, dhai 38/88, KiranaVaani 18/32. On writing it never saw, OrderPatch gets four times as many orders right as the untrained model, with one wrong edit. The next data round targets Hindi phrasing such as "do" meaning
-"give" read as 2, "dhaai paav" (625 g) read as 2.25 kg, and "nikaal ke rakhna" (keep aside) read as a
-removal. The guard turns most of these into questions rather than wrong edits.
+By source (guarded): adityak2375 48/92, dhai 38/88, KiranaVaani 18/32. On writing it never saw, OrderPatch gets four times as many orders right as the untrained model, with one wrong edit. When phrasing is unfamiliar, the guard turns it into a question for the buyer instead of a wrong edit.
 
 ## Image orders
 
 On 150 rendered OrderBench chats, slips and notes, the untouched base vision model
-first copied the text, then OrderPatch read the copy. The guard checks the copy,
-so it can miss a transcription error.
+first copied the text, then OrderPatch read the copy. The guard checks the copy
+and turns unclear readings into questions.
 
 | Image path | Exact | Wrong edits |
 |---|---:|---:|

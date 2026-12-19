@@ -400,7 +400,7 @@ For a running OpenAI-compatible API, pass its `/v1` root and served model
 name to `OpenAIBackend`. Disable thinking on the server. The endpoint receives
 the catalogue and order context. Use a local endpoint for private orders.
 For llama.cpp, load a compatible GGUF in llama-server. For Ollama, place
-`orderpatch.gguf` beside `Modelfile` and run `ollama create orderpatch -f Modelfile`.
+`orderpatch.gguf` beside `Modelfile` and run `ollama create orderpatch -f Modelfile`. Tested on 19 Dec 2026 with the official Ollama Linux build on Kaggle: the Q8_0 file scores 36 of 40 on the same fresh cases as llama.cpp, with 39 of 40 outputs identical (chat API with thinking off, and raw prompt).
 The package includes the template only. Verify the chat template and responses
 on known orders before use. The GGUF slice does not test a live API.
 

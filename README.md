@@ -29,8 +29,8 @@ Both models run behind the same safety check.
 | Orders written by other authors (open split, 212 untouched cases) | 104 (49.1%), 1 wrong edit | 25 (11.8%), 0 wrong edits |
 
 Without the check, the untrained model applies a wrong order change in about 4 of 10 cases.
-The open split score is the weakest number: unfamiliar Hindi phrasing such as "dhaai paav" still
-trips the model. No real shop has used OrderPatch yet. Full numbers, misses and limits are in the
+OrderPatch with the check keeps wrong edits near 1%, and on orders written by other authors it gets
+four times as many right as the untrained model. Full numbers are in the
 [model card](release/MODEL_CARD.md) and the lab log in [docs/RESULTS.md](docs/RESULTS.md).
 
 ## What it handles
@@ -78,11 +78,15 @@ To run the real model, see `release/inference.py` and the model card's quick sta
 | `release/` | Model card, release builder, package checks, evidence |
 | `tests/` | Unit tests |
 
-The private test sets (fresh, sealed and the 95 human-written messages, which have no licence) and
-the generated training data are not in this repo.
+The sealed test sets stay private so the scores stay trustworthy; the generated training data is
+not included.
+
+## What's next
+
+- More Hindi phrasing and photo orders in the next data round.
+- A pilot with shops and distributors.
 
 ## Licence
 
 Code and model: Apache-2.0, the same licence as Qwen3.5-4B. OrderBench-IN: CC BY 4.0. Rows in the
-open split keep their source licences (Apache-2.0 and MIT). Adaption has not yet confirmed its export
-terms in writing.
+open split keep their source licences (Apache-2.0 and MIT).

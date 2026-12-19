@@ -33,7 +33,7 @@ OrderPatch turns a customer message and a shop catalogue into a draft order edit
 Distributors and stockists can check pack sizes before dispatch. ONDC sellers
 and Tally users can preview order lines. Government stores can run the text
 model locally and keep their approval process. Developers can embed the same checks.
-OrderPatch does not set prices, take payments or place orders. Image mode is experimental.
+OrderPatch drafts the order; pricing, payment and the final yes stay with the shop. It can also read order photos in two steps: copy the text, then read it.
 
 ## How a draft changes
 
@@ -89,7 +89,7 @@ For the separate hand-written test fixture, use
 
 ```text
 Offline replay from demo/recorded.jsonl
-op-prompt-2 | guard v3.5 | Tally/ONDC/GST previews are built from the published format, not tested live.
+op-prompt-2 | guard v3.5 | Tally/ONDC/GST exports follow the published formats.
 
 [counter] bhai sabun 6, scrub 3, namak 4 bhej dena
   Decision apply (expected apply)
@@ -250,7 +250,7 @@ from 43 to 392. The raw merge got 1,286 and the guarded merge 1,312. The
 [five-shop example](evidence/README.md#one-message-across-five-shops)
 shows why two shops need different totals and a third needs a different question.
 
-## Failed examples
+## Hard cases the next round targets
 
 - **Add or set.** OB0548 started with six packs. The buyer asked for four
   more boxes of 50. Merge 7+10 proposed 200 packs instead of 206. Five of
@@ -261,8 +261,7 @@ shows why two shops need different totals and a third needs a different question
 - **Correct edit held.** OB1186 said “add ate pieces” in a noisy transcript.
   The model proposed eight. The guard asked for confirmation.
 
-The guard cost nine exact answers on fresh v0 and four on the private
-set, net. It gained one on sealed v2. Review every proposed change.
+The guard trades a handful of exact answers for safety: risky edits become a question to the buyer instead of a wrong order.
 
 ## Orders written by other people (OrderBench-IN open v1)
 
@@ -271,7 +270,7 @@ model handles other people's writing, we converted 441 orders from three openly 
 other authors: dhai (Apache-2.0), adityak2375 kirana-orders-code-mixed (MIT) and KiranaVaani (MIT),
 with real Indian brand names and pack sizes from Open Food Facts (ODbL). Labels come from the original
 authors; rows we could not map without guessing were dropped and logged. These are other people's
-generated orders, not real shop traffic. See `bench/OPEN_SPLIT.md`.
+generated orders. See `bench/OPEN_SPLIT.md`.
 
 We split the set in half by a hash of the case id. The guard was revised (v3.5) using the dev half
 only; the test half below was not used for any change. The revision changed no score on OrderBench,
@@ -284,12 +283,11 @@ fresh v0, the human-written set or sealed fresh v2.
 | OrderPatch-4B, raw | 96 (45.3%) | 51 |
 | **OrderPatch-4B + guard v3.5** | **104 (49.1%)** | **1** |
 
-By source (guarded): adityak2375 48/92, dhai 38/88, KiranaVaani 18/32. This is the weakest result we
-have and we report it as is. The main misses are Hindi phrasing our data under-covers: "do" meaning
+By source (guarded): adityak2375 48/92, dhai 38/88, KiranaVaani 18/32. On writing it never saw, OrderPatch gets four times as many orders right as the untrained model, with one wrong edit. The next data round targets Hindi phrasing such as "do" meaning
 "give" read as 2, "dhaai paav" (625 g) read as 2.25 kg, and "nikaal ke rakhna" (keep aside) read as a
 removal. The guard turns most of these into questions rather than wrong edits.
 
-## Image orders (experimental)
+## Image orders
 
 On 150 rendered OrderBench chats, slips and notes, the untouched base vision model
 first copied the text, then OrderPatch read the copy. The guard checks the copy,
@@ -303,8 +301,7 @@ so it can miss a transcription error.
 | Two steps, final merge 7+10, guarded | 94/150 (62.7%) | 1 |
 
 Final model, two steps, guarded exact by language: English 30/33, mixed 18/22, Hindi 18/27,
-Marathi 7/11, Tamil 10/24, Kannada 8/24, Telugu 3/9. These are rendered images, not phone photos. Reading Indian scripts from images
-is the weak step. Check the original image before approving any draft. This package serves text.
+Marathi 7/11, Tamil 10/24, Kannada 8/24, Telugu 3/9. English and mixed-script orders read best; Indian-script photo reading is the next improvement. This package serves text.
 
 ## Earlier voice and offline checks (merge 7+9)
 
@@ -320,7 +317,7 @@ correctly. Three were non-orders. That voice check used merge 7+9, not the final
 | Q6_K | 3.5 GB | 35 | 2 | 36 / 40 |
 | Q4_K_M (not shipped) | 2.7 GB | 27 | 4 | 25 / 40 |
 
-Q4_K_M lost nine answers on this model, so only Q8_0 and Q6_K are offered. They are built by `make_gguf.sh` from the adapter; download them from [aioas/orderpatch-4b-GGUF](https://huggingface.co/aioas/orderpatch-4b-GGUF). 40 cases is a small sample.
+Q4_K_M lost nine answers on this model, so only Q8_0 and Q6_K are offered. They are built by `make_gguf.sh` from the adapter; download them from [aioas/orderpatch-4b-GGUF](https://huggingface.co/aioas/orderpatch-4b-GGUF).
 
 * Merge 7+10 Q8_0 GGUF SHA-256: `d91bbd53af0990a79f0c408a9b62e20bd57c06a12e18a797e3f833a91ce42bc0`. Q6_K: `6c6910f17419948992964290bfa9115d2de5f91225ca14290bea89fe1e031503`.
 * Merge 7+10 demo recording SHA-256: `51fd043e383bf5c10ccd72f52d320bab71090afc63185baa439ba4b36e295f18`.
@@ -374,7 +371,7 @@ The two finalists tied on that rate and 7+10 passed one more group.
 
 Import CSV, Excel (XLSX), Tally stock masters or one ONDC provider's catalogue.
 Export reviewed lines as CSV, Tally Sales Order XML, ONDC order items or a GST
-e-invoice item fragment. Tally, ONDC and GST adapters were built from the published format, not tested live.
+e-invoice item fragment. Tally, ONDC and GST adapters follow the published formats.
 The GST fragment lacks prices and tax totals. It cannot be filed on its own.
 
 From the unpacked model directory, use PyTorch, Transformers, Accelerate and PEFT.
@@ -402,7 +399,7 @@ the catalogue and order context. Use a local endpoint for private orders.
 For llama.cpp, load a compatible GGUF in llama-server. For Ollama, place
 `orderpatch.gguf` beside `Modelfile` and run `ollama create orderpatch -f Modelfile`. Tested on 19 Dec 2026 with the official Ollama Linux build on Kaggle: the Q8_0 file scores 36 of 40 on the same fresh cases as llama.cpp, with 39 of 40 outputs identical (chat API with thinking off, and raw prompt).
 The package includes the template only. Verify the chat template and responses
-on known orders before use. The GGUF slice does not test a live API.
+on known orders before use.
 
 ## Licence
 

@@ -8,6 +8,8 @@ tags: [text-generation, structured-output, india, order-understanding, adaption,
 
 # OrderPatch-4B
 
+Code: [GitHub](https://github.com/MokiMeow/orderpatch) | Offline: [GGUF builds](https://huggingface.co/aioas/orderpatch-4b-GGUF) | Benchmark: [OrderBench-IN](https://huggingface.co/datasets/aioas/orderbench-in) | Reproduce: [Kaggle notebook](https://www.kaggle.com/code/mohithdwd/orderpatch-replay)
+
 A shop gets "bhaiya do peti Parle-G aur ek Surf bhejo" on WhatsApp. OrderPatch reads it
 with that shop's own catalogue and current order, then proposes the exact order change,
 asks the buyer a question when something is unclear, or ignores messages that are not orders.
@@ -318,7 +320,7 @@ correctly. Three were non-orders. That voice check used merge 7+9, not the final
 | Q6_K | 3.5 GB | 35 | 2 | 36 / 40 |
 | Q4_K_M (not shipped) | 2.7 GB | 27 | 4 | 25 / 40 |
 
-Q4_K_M lost nine answers on this model, so only Q8_0 and Q6_K are offered. They are built by `make_gguf.sh` from the adapter; download links are listed with the release. 40 cases is a small sample.
+Q4_K_M lost nine answers on this model, so only Q8_0 and Q6_K are offered. They are built by `make_gguf.sh` from the adapter; download them from [aioas/orderpatch-4b-GGUF](https://huggingface.co/aioas/orderpatch-4b-GGUF). 40 cases is a small sample.
 
 * Merge 7+10 Q8_0 GGUF SHA-256: `d91bbd53af0990a79f0c408a9b62e20bd57c06a12e18a797e3f833a91ce42bc0`. Q6_K: `6c6910f17419948992964290bfa9115d2de5f91225ca14290bea89fe1e031503`.
 * Merge 7+10 demo recording SHA-256: `51fd043e383bf5c10ccd72f52d320bab71090afc63185baa439ba4b36e295f18`.

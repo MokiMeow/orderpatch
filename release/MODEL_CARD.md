@@ -8,7 +8,7 @@ tags: [text-generation, structured-output, india, order-understanding, adaption,
 
 # OrderPatch-4B
 
-Code: [GitHub](https://github.com/MokiMeow/orderpatch) | Offline: [GGUF builds](https://huggingface.co/aioas/orderpatch-4b-GGUF) | Benchmark: [OrderBench-IN](https://huggingface.co/datasets/aioas/orderbench-in) | Reproduce: [Kaggle notebook](https://www.kaggle.com/code/mohithdwd/orderpatch-replay)
+Code: [GitHub](https://github.com/MokiMeow/orderpatch) | Offline: [GGUF builds](https://huggingface.co/aioas/orderpatch-4b-GGUF) | Benchmark: [OrderBench-IN](https://huggingface.co/datasets/aioas/orderbench-in) | Reproduce: [Kaggle notebook](https://www.kaggle.com/code/mohithdwd/orderpatch-replay) | Story: [how it was built](https://x.com/smohiths/status/2134333284813557814)
 
 A shop gets "bhaiya do peti Parle-G aur ek Surf bhejo" on WhatsApp. OrderPatch reads it
 with that shop's own catalogue and current order, then proposes the exact order change,

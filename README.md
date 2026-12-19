@@ -17,6 +17,7 @@ The model was trained with Adaption's AutoScientist on data checked with Adaptiv
 | Benchmark | [HF dataset](https://huggingface.co/datasets/aioas/orderbench-in), [Kaggle dataset](https://www.kaggle.com/datasets/mohithdwd/orderbench-in) |
 | Kaggle model | [kaggle.com/models/mohithdwd/orderpatch-4b](https://www.kaggle.com/models/mohithdwd/orderpatch-4b) |
 | Reproduce every number | [Kaggle notebook](https://www.kaggle.com/code/mohithdwd/orderpatch-replay) |
+| How it was built (article + diagrams) | [X article](https://x.com/smohiths/status/2134333284813557814), [on GitHub](docs/article/README.md) |
 
 ## Results
 
